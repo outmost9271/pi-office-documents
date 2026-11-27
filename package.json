@@ -1,0 +1,9 @@
+{
+  "name": "office-documents",
+  "version": "1.0.0",
+  "description": "Pi 的 Word 编辑、分页预览和 Office 格式转换工具包",
+  "private": true,
+  "keywords": ["pi-package"],
+  "pi": {"extensions": ["./extensions/index.ts"], "skills": ["./skills"]},
+  "peerDependencies": {"@earendil-works/pi-coding-agent": "*"}
+}

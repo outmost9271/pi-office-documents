@@ -1,0 +1,26 @@
+#!/bin/sh
+set -eu
+
+fail() { printf >&2 '%s\n' "$*"; exit 2; }
+
+engine=${DOCX_CONTAINER_ENGINE:-podman}
+image=${DOCX_RENDER_IMAGE:-localhost/docx-render:0.25.0}
+case "$engine" in podman|docker) ;; *) fail '引擎只支持 podman 或 docker。';; esac
+command -v "$engine" >/dev/null || fail "未找到容器引擎：$engine"
+"$engine" image inspect "$image" >/dev/null || fail '未找到本地镜像，请先用同一引擎执行 build-image。'
+
+here=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd -P)
+work=$(pwd -P)
+mkdir -p -- "$here/fonts"
+fonts=$(CDPATH='' cd -- "$here/fonts" && pwd -P)
+case "$work:$fonts" in *,*|*\"*) fail '挂载目录路径不能包含逗号或双引号。';; esac
+
+set -- --user "$(id -u):$(id -g)" \
+    --mount "type=bind,src=$work,dst=/work" \
+    --mount "type=bind,src=$fonts,dst=/usr/share/fonts/host-custom,ro" \
+    --workdir /work --entrypoint /usr/bin/soffice "$image" "$@"
+if [ "$engine" = podman ]; then
+    set -- --userns=keep-id "$@"
+fi
+exec "$engine" run --rm --pull=never --network=none --cap-drop=ALL \
+    --security-opt=no-new-privileges "$@"

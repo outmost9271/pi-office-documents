@@ -1,0 +1,20 @@
+#!/bin/sh
+set -eu
+
+here=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd -P)
+engine=${DOCX_CONTAINER_ENGINE:-podman}
+image=${DOCX_RENDER_IMAGE:-localhost/docx-render:0.25.0}
+mirror=${ALPINE_MIRROR:-https://mirrors.huaweicloud.com/alpine}
+binary=${DOCX_BINARY:-$here/cli/docx}
+checksum=${DOCX_SHA256:-e59d32f2a1ffd696bbb816015bea1f437cba4f3864e0e62f6b83df9acc55bfe6}
+
+case "$engine" in podman|docker) ;; *) printf >&2 '引擎只支持 podman 或 docker。\n'; exit 2;; esac
+command -v "$engine" >/dev/null || { printf >&2 '未找到容器引擎：%s\n' "$engine"; exit 1; }
+context=$(mktemp -d)
+trap 'rm -rf -- "$context"' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+cp -- "$here/Dockerfile" "$context/Dockerfile"
+cp -- "$binary" "$context/docx"
+(cd "$context" && printf '%s  docx\n' "$checksum" | sha256sum -c -)
+"$engine" build --build-arg "ALPINE_MIRROR=$mirror" -t "$image" "$context"

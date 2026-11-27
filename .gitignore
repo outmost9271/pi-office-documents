@@ -1,0 +1,9 @@
+claude-code-api-key.txt
+.env
+.env.*
+.pi/
+.claude/
+eval-results/
+__pycache__/
+fonts/*
+!fonts/.gitkeep

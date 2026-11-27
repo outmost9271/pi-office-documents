@@ -1,0 +1,376 @@
+{
+  "model": "magpie/qwenwork/deepseek-flash",
+  "claude_code": "2.1.331",
+  "rounds": {
+    "confirm-b": {
+      "docx-cli/create": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 22.14,
+        "tool_calls": 7
+      },
+      "docx-cli/hidden": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 26.13,
+        "tool_calls": 8
+      },
+      "docx-cli/negative": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 4.02,
+        "tool_calls": 1
+      },
+      "docx-cli/nested": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 18.07,
+        "tool_calls": 9
+      },
+      "docx-cli/read": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 30.12,
+        "tool_calls": 10
+      },
+      "docx-render/hidden": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 46.27,
+        "tool_calls": 8
+      },
+      "docx-render/missing": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 9.07,
+        "tool_calls": 2
+      },
+      "docx-render/negative": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 6.04,
+        "tool_calls": 2
+      },
+      "docx-render/nested": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 28.16,
+        "tool_calls": 9
+      },
+      "docx-render/view": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 36.21,
+        "tool_calls": 8
+      },
+      "office-workflow/hidden": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 20.13,
+        "tool_calls": 1
+      },
+      "office-workflow/negative": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 5.04,
+        "tool_calls": 2
+      },
+      "office-workflow/nested": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 34.17,
+        "tool_calls": 7
+      },
+      "office-workflow/path": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 15.07,
+        "tool_calls": 1
+      },
+      "office-workflow/plan": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 16.09,
+        "tool_calls": 1
+      },
+      "soffice/hidden": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 30.18,
+        "tool_calls": 11
+      },
+      "soffice/missing": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 11.06,
+        "tool_calls": 3
+      },
+      "soffice/negative": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 5.01,
+        "tool_calls": 2
+      },
+      "soffice/nested": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 23.15,
+        "tool_calls": 10
+      },
+      "soffice/pdf": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 28.16,
+        "tool_calls": 10
+      }
+    },
+    "confirm-c": {
+      "docx-cli/create": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 16.09,
+        "tool_calls": 5
+      },
+      "docx-cli/hidden": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 24.12,
+        "tool_calls": 8
+      },
+      "docx-cli/negative": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 5.02,
+        "tool_calls": 2
+      },
+      "docx-cli/nested": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 29.11,
+        "tool_calls": 9
+      },
+      "docx-cli/read": {
+        "skill_sha256": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 31.13,
+        "tool_calls": 10
+      },
+      "docx-render/hidden": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 51.21,
+        "tool_calls": 10
+      },
+      "docx-render/missing": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 10.06,
+        "tool_calls": 2
+      },
+      "docx-render/negative": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 4.03,
+        "tool_calls": 1
+      },
+      "docx-render/nested": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 28.2,
+        "tool_calls": 11
+      },
+      "docx-render/view": {
+        "skill_sha256": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 46.22,
+        "tool_calls": 8
+      },
+      "office-workflow/hidden": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 17.09,
+        "tool_calls": 1
+      },
+      "office-workflow/negative": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 5.03,
+        "tool_calls": 2
+      },
+      "office-workflow/nested": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 31.23,
+        "tool_calls": 7
+      },
+      "office-workflow/path": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 14.09,
+        "tool_calls": 1
+      },
+      "office-workflow/plan": {
+        "skill_sha256": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 16.07,
+        "tool_calls": 1
+      },
+      "soffice/hidden": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 53.26,
+        "tool_calls": 12
+      },
+      "soffice/missing": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 13.06,
+        "tool_calls": 4
+      },
+      "soffice/negative": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 5.03,
+        "tool_calls": 2
+      },
+      "soffice/nested": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 22.1,
+        "tool_calls": 11
+      },
+      "soffice/pdf": {
+        "skill_sha256": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+        "returncode": 0,
+        "model": [
+          "qwenwork/deepseek-flash"
+        ],
+        "seconds": 27.14,
+        "tool_calls": 14
+      }
+    }
+  },
+  "final_skills": {
+    "docx-cli": "1402b1102c869f92f133768e57148fb22caa56b55cde1c48770fc6975af12c7e",
+    "docx-render": "8777577963fb6db55e78ba9151a7cc95de553a1e00c8aab3b830e48da97928d2",
+    "soffice": "f97fb107cb05aad045e0b27dc99d8d1bc598ee92a06bab467c5dc8c400531ef1",
+    "office-workflow": "3d79894ec05779c1cb8b019a7073da06b02eac4e3329a577314e8aab5d30e158"
+  }
+}

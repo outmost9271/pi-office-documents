@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Eval-only: translate the two wrappers' mounts inside an already isolated container.
+Not a Docker implementation. Never installed on the user's PATH by the plugin.
+"""
+import json, os, subprocess, sys
+args = sys.argv[1:]
+image = 'localhost/docx-render:0.25.0'
+if args == ['image','inspect', image]: sys.exit(0)
+if not args or args[0] != 'run' or image not in args: sys.exit(2)
+i = args.index(image)
+flags, argv = args[:i], args[i+1:]
+mounts = {}
+for i, x in enumerate(flags):
+    if x == '--mount':
+        m = dict(s.split('=', 1) for s in flags[i+1].split(',') if '=' in s)
+        mounts[m['dst']] = m['src']
+if '--workdir' in flags: os.chdir(mounts['/work'])
+if '--entrypoint' in flags: os.execv('/usr/bin/soffice', ['soffice', *argv])
+def local(a):
+    for dst, src in mounts.items():
+        if a == dst or a.startswith(dst+'/'): return src+a[len(dst):]
+    return a
+env = dict(os.environ, PATH='/usr/local/bin:/usr/bin:/bin')  # same isolation as the real render container
+p = subprocess.run(['/usr/local/bin/docx', *map(local,argv)], stdout=subprocess.PIPE, env=env)
+if '/output' in mounts:
+    sys.stdout.buffer.write(p.stdout.replace(mounts['/output'].encode()+b'/', b'/output/'))
+else: sys.stdout.buffer.write(p.stdout)
+sys.exit(p.returncode)
